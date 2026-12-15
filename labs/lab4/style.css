@@ -1,0 +1,5 @@
+body { max-width: 900px; margin: 40px auto; padding: 0 20px; font: 18px/1.5 Arial, sans-serif; color: #1b1b1b; }
+header { border-bottom: 1px solid #ccc; margin-bottom: 24px; }
+nav a { margin-right: 18px; }
+article, .contact { border: 1px solid #ddd; padding: 16px; margin: 14px 0; }
+time { color: #555; }
